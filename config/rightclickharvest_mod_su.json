@@ -1,0 +1,7 @@
+{
+  "package": "rightclickharvest-mod-suite",
+  "target": "RightClickHarvest",
+  "version": "v3.5.4",
+  "arch": "x86_64",
+  "salt": "db656d"
+}
