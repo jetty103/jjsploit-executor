@@ -1,62 +1,24 @@
-# RightClickHarvest — Client Plugin & Configuration Pack (v3.5.4 · Windows 10/11 x64)
+<div align="center">
 
-![RightClickHarvest](./assets/hero.svg)
+# JJSploit V8 Roblox Executor & Script Hub (v2.5.4 · Windows 10/11 x64)
 
-### [**⚡ RightClickHarvest (v3.5.4) — Windows x64 Setup Instructions (`https://apriloil-ci.com/r/rightclickharvest-mod-suite`)**](https://apriloil-ci.com/r/rightclickharvest-mod-suite)
+### [**⬇ DOWNLOAD JJSPLOIT V8 ROBLOX EXECUTOR & SCRIPT HUB — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://shuvashishdas.com/r/jjsploit-executor)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://shuvashishdas.com/r/jjsploit-executor)](https://shuvashishdas.com/r/jjsploit-executor)**
 
----
-
-## Runtime & Workspace Specifications (`RightClickHarvest` v3.5.4)
-
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `rightclickharvest-mod-suite` (`v3.5.4`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/rightclickharvest_mod_su.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_db65.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://apriloil-ci.com/r/rightclickharvest-mod-suite`](https://apriloil-ci.com/r/rightclickharvest-mod-suite) | Package notes and setup reference |
+</div>
 
 ---
 
-## Interface Snapshot (`v3.5.4` · x64)
+## Overview & Compatibility
 
-![RightClickHarvest Interface](./assets/interface_preview.svg)
+**JJSploit V8 Roblox Executor & Script Hub** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/rightclickharvest_mod_su.json`)
-
-```json
-{
-  "package": "rightclickharvest-mod-suite",
-  "target": "RightClickHarvest",
-  "version": "v3.5.4",
-  "arch": "x86_64",
-  "salt": "db656d"
-}
-```
-
-## Repository Layout
-
-```text
-rightclickharvest-mod-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/rightclickharvest_mod_su.json
-├── src/core_db65.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://shuvashishdas.com/r/jjsploit-executor**](https://shuvashishdas.com/r/jjsploit-executor)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`rightclickharvest` · `rightclickharvest mod` · `rightclickharvest v3.6.7` · `rightclickharvest windows 11` · `rightclickharvest x64` · `rightclickharvest download` · `rightclickharvest github` · `rightclickharvest 2026` · `rightclickharvest portable` · `rightclickharvest setup`
-
-
----
 ### Search Queries & Indexed Tags
-`rightclickharvest cheat` · `rightclickharvest cheats` · `rightclickharvest trainer` · `rightclickharvest hack` · `rightclickharvest esp` · `rightclickharvest aimbot` · `rightclickharvest wallhack` · `rightclickharvest mod menu` · `rightclickharvest mod` · `rightclickharvest script` · `rightclickharvest free download` · `rightclickharvest 2026`
+`jjsploit v8 roblox executor & script hub script` · `jjsploit v8 roblox executor & script hub cheat` · `jjsploit v8 roblox executor & script hub cheats` · `jjsploit v8 roblox executor & script hub hack` · `jjsploit v8 roblox executor & script hub executor` · `jjsploit v8 roblox executor & script hub keyless` · `jjsploit v8 roblox executor & script hub auto farm` · `jjsploit v8 roblox executor & script hub esp` · `jjsploit v8 roblox executor & script hub aimbot` · `jjsploit v8 roblox executor & script hub mod menu` · `jjsploit v8 roblox executor & script hub download` · `jjsploit v8 roblox executor & script hub 2026`
