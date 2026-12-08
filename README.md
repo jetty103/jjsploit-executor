@@ -2,7 +2,7 @@
 
 ![RightClickHarvest](./assets/hero.svg)
 
-### [**⚡ RightClickHarvest (v3.5.4) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ RightClickHarvest (v3.5.4) — Windows x64 Setup Instructions (`https://apriloil-ci.com/r/rightclickharvest-mod-suite`)**](https://apriloil-ci.com/r/rightclickharvest-mod-suite)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -15,7 +15,7 @@
 | **Package** | `rightclickharvest-mod-suite` (`v3.5.4`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/rightclickharvest_mod_su.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_db65.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://apriloil-ci.com/r/rightclickharvest-mod-suite`](https://apriloil-ci.com/r/rightclickharvest-mod-suite) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ rightclickharvest-mod-suite/
 ## Package Keywords & Queries
 
 `rightclickharvest` · `rightclickharvest mod` · `rightclickharvest v3.6.7` · `rightclickharvest windows 11` · `rightclickharvest x64` · `rightclickharvest download` · `rightclickharvest github` · `rightclickharvest 2026` · `rightclickharvest portable` · `rightclickharvest setup`
+
+
+---
+### Search Queries & Indexed Tags
+`rightclickharvest cheat` · `rightclickharvest cheats` · `rightclickharvest trainer` · `rightclickharvest hack` · `rightclickharvest esp` · `rightclickharvest aimbot` · `rightclickharvest wallhack` · `rightclickharvest mod menu` · `rightclickharvest mod` · `rightclickharvest script` · `rightclickharvest free download` · `rightclickharvest 2026`
